@@ -1,2 +1,2 @@
 # Write your MySQL query statement below
-SELECT * FROM cinema WHERE id%2 != 0 AND description NOT LIKE "%boring%" ORDER BY rating DESC
+SELECT * FROM Cinema WHERE id % 2 != 0 and description != 'boring' ORDER BY rating DESC
