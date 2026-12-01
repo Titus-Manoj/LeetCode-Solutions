@@ -443,6 +443,7 @@
 | [1527-patients-with-a-condition](https://github.com/Titus-Manoj/LeetCode-Solutions/tree/master/1527-patients-with-a-condition) |
 | [1667-fix-names-in-a-table](https://github.com/Titus-Manoj/LeetCode-Solutions/tree/master/1667-fix-names-in-a-table) |
 | [1724-customer-who-visited-but-did-not-make-any-transactions](https://github.com/Titus-Manoj/LeetCode-Solutions/tree/master/1724-customer-who-visited-but-did-not-make-any-transactions) |
+| [1731-the-number-of-employees-which-report-to-each-employee](https://github.com/Titus-Manoj/LeetCode-Solutions/tree/master/1731-the-number-of-employees-which-report-to-each-employee) |
 | [1757-recyclable-and-low-fat-products](https://github.com/Titus-Manoj/LeetCode-Solutions/tree/master/1757-recyclable-and-low-fat-products) |
 | [1773-percentage-of-users-attended-a-contest](https://github.com/Titus-Manoj/LeetCode-Solutions/tree/master/1773-percentage-of-users-attended-a-contest) |
 | [1801-average-time-of-process-per-machine](https://github.com/Titus-Manoj/LeetCode-Solutions/tree/master/1801-average-time-of-process-per-machine) |
