@@ -453,6 +453,7 @@
 | [1908-recyclable-and-low-fat-products](https://github.com/Titus-Manoj/LeetCode-Solutions/tree/master/1908-recyclable-and-low-fat-products) |
 | [1934-confirmation-rate](https://github.com/Titus-Manoj/LeetCode-Solutions/tree/master/1934-confirmation-rate) |
 | [1942-primary-department-for-each-employee](https://github.com/Titus-Manoj/LeetCode-Solutions/tree/master/1942-primary-department-for-each-employee) |
+| [1978-employees-whose-manager-left-the-company](https://github.com/Titus-Manoj/LeetCode-Solutions/tree/master/1978-employees-whose-manager-left-the-company) |
 | [2057-count-salary-categories](https://github.com/Titus-Manoj/LeetCode-Solutions/tree/master/2057-count-salary-categories) |
 | [2087-confirmation-rate](https://github.com/Titus-Manoj/LeetCode-Solutions/tree/master/2087-confirmation-rate) |
 | [2127-employees-whose-manager-left-the-company](https://github.com/Titus-Manoj/LeetCode-Solutions/tree/master/2127-employees-whose-manager-left-the-company) |
