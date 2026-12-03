@@ -1,7 +1,4 @@
 # Write your MySQL query statement below
-select case when id % 2 =1 and id+1 in (select id from Seat) then id+1
-            when id % 2 =0 then id-1
-            else id
-        end as id, student
-        from Seat
-        order by id;
+SELECT IF(id < (SELECT MAX(id) FROM seat), IF(id%2=0, id-1, id+1), IF(id%2=0, id-1, id)) as id, student
+FROM Seat
+Order by id
