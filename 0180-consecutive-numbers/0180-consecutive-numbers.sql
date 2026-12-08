@@ -1,7 +1,5 @@
 # Write your MySQL query statement below
-SELECT DISTINCT l1.num AS ConsecutiveNums
-FROM Logs l1, Logs l2, Logs l3
-WHERE l1.num = l2.num
-AND l2.num = l3.num
-AND l1.id = l2.id - 1
-AND l2.id = l3.id - 1 
+SELECT DISTINCT e1.num as ConsecutiveNums FROM Logs e1, Logs e2, Logs e3
+WHERE e1.num = e2.num AND e2.num = e3.num
+AND e1.id = e2.id - 1
+AND e2.id = e3.id - 1
