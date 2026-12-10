@@ -423,6 +423,7 @@
 | [1153-product-sales-analysis-i](https://github.com/Titus-Manoj/LeetCode-Solutions/tree/master/1153-product-sales-analysis-i) |
 | [1155-product-sales-analysis-iii](https://github.com/Titus-Manoj/LeetCode-Solutions/tree/master/1155-product-sales-analysis-iii) |
 | [1161-project-employees-i](https://github.com/Titus-Manoj/LeetCode-Solutions/tree/master/1161-project-employees-i) |
+| [1164-product-price-at-a-given-date](https://github.com/Titus-Manoj/LeetCode-Solutions/tree/master/1164-product-price-at-a-given-date) |
 | [1182-game-play-analysis-iv](https://github.com/Titus-Manoj/LeetCode-Solutions/tree/master/1182-game-play-analysis-iv) |
 | [1245-user-activity-for-the-past-30-days-i](https://github.com/Titus-Manoj/LeetCode-Solutions/tree/master/1245-user-activity-for-the-past-30-days-i) |
 | [1258-article-views-i](https://github.com/Titus-Manoj/LeetCode-Solutions/tree/master/1258-article-views-i) |
