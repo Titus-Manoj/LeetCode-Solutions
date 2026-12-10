@@ -1,22 +1,18 @@
 # Write your MySQL query statement below
-SELECT
+SELECT DISTINCT
     visited_on,
-    (
-        SELECT SUM(amount)
-        FROM customer
-        WHERE visited_on BETWEEN DATE_SUB(c.visited_on, INTERVAL 6 DAY) AND c.visited_on
+    SUM(SUM(amount)) OVER (
+        ORDER BY visited_on
+        RANGE BETWEEN INTERVAL 6 DAY PRECEDING AND CURRENT ROW
     ) AS amount,
     ROUND(
-        (
-            SELECT SUM(amount) / 7
-            FROM customer
-            WHERE visited_on BETWEEN DATE_SUB(c.visited_on, INTERVAL 6 DAY) AND c.visited_on
+        AVG(SUM(amount)) OVER (
+            ORDER BY visited_on
+            RANGE BETWEEN INTERVAL 6 DAY PRECEDING AND CURRENT ROW
         ),
         2
     ) AS average_amount
-FROM customer c
-WHERE visited_on >= (
-        SELECT DATE_ADD(MIN(visited_on), INTERVAL 6 DAY)
-        FROM customer
-    )
-GROUP BY visited_on;
+FROM Customer
+GROUP BY visited_on
+ORDER BY visited_on
+LIMIT 1000 OFFSET 6;
